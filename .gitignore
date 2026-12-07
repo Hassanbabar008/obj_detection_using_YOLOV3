@@ -1,4 +1,5 @@
-﻿*.keras
+﻿*.jpg
+*.keras
 *.h5
 *.weights
 .ipynb_checkpoints/
